@@ -1,0 +1,90 @@
+\documentclass{article}
+\usepackage[T2A]{fontenc}
+\usepackage[cp1251]{inputenc}
+\usepackage{amsthm}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsfonts}
+\usepackage{mathrsfs}
+\usepackage[12pt]{extsizes}
+\usepackage{fancyvrb}
+\usepackage{indentfirst}
+\usepackage[
+  left=2cm, right=2cm, top=2cm, bottom=2cm, headsep=0.2cm, footskip=0.6cm, bindingoffset=0cm
+]{geometry}
+\usepackage[english,russian]{babel}
+
+
+\begin{document}
+\section*{¬ариант 7}
+
+≈сли требуетс€ улучшить качество переходных процессов при некотором
+фиксированном \(\mathbf{s}=\mathbf{s}_0\), то в этом случае целесообразно выполнить
+параметрический синтез, т.е. выбор значений параметров обратных св€зей,
+на основе минимизации функции \(f(\mathbf{p},\mathbf{s}_0)\), где
+
+\begin{flushleft}
+\hspace*{1cm}
+$\displaystyle
+f(\mathbf{p},\mathbf{s})=
+\left(
+\left\|R_A(0,\mathbf{p}_0,\mathbf{s})\right\|^{-2}
++
+\left\|R_A(0,\mathbf{p},\mathbf{s})\right\|^{-2}
+\right)
+\int\limits_{0}^{\infty}
+f(\mathbf{p},\mathbf{s},\omega)\,d\omega,
+$
+\end{flushleft}
+\vspace{-0.5cm}
+\begin{equation}
+	\begin{aligned}
+		f(\mathbf{p},\mathbf{s},\omega)
+		&=
+		\left\|
+		R_A(\omega,\mathbf{p},\mathbf{s})
+		-
+		R_A(0,\mathbf{p},\mathbf{s})R_A^{*}(\omega)
+		\right\|^{2}
+		+
+		c_{1}
+		\left\|
+		R_A^{\prime}(\omega,\mathbf{p},\mathbf{s})
+		-
+		R_A(0,\mathbf{p},\mathbf{s})R_A^{*\prime}(\omega)
+		\right\|^{2}
+		+
+		\\
+		&\quad
+		+
+		c_{2}
+		\left\|
+		R_A^{\prime\prime}(\omega,\mathbf{p},\mathbf{s})
+		-
+		R_A(0,\mathbf{p},\mathbf{s})R_A^{*\prime\prime}(\omega)
+		\right\|^{2},
+		\qquad
+		()^{\prime}={d()}/{d\omega},
+	\end{aligned}
+\end{equation}
+\vspace{-0.2cm}
+\begin{flushleft}
+$\displaystyle
+R_{A_{\nu j}}(\omega,\mathbf{p},\mathbf{s})=
+\left\{
+\begin{array}{ll}
+	\Re \Phi_{\nu j}(i\omega,\mathbf{p},\mathbf{s}),
+	&
+	A_j(\mathbf{p},\mathbf{s})\neq0,
+	\\[2ex]
+	\sqrt{1+\omega^2}\,
+	\Re\!\left[\Psi_{\nu j}(i\omega,\mathbf{p},\mathbf{s})\right],
+	&
+	A_j(\mathbf{p},\mathbf{s})=0.
+\end{array}
+\right.
+$
+\end{flushleft}
+
+\end{document}
+
